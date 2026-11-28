@@ -164,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0790-domino-and-tromino-tiling](https://github.com/Shezan-Anwar/DSA/tree/master/0790-domino-and-tromino-tiling) |
 | [0877-stone-game](https://github.com/Shezan-Anwar/DSA/tree/master/0877-stone-game) |
 | [0931-minimum-falling-path-sum](https://github.com/Shezan-Anwar/DSA/tree/master/0931-minimum-falling-path-sum) |
+| [0935-knight-dialer](https://github.com/Shezan-Anwar/DSA/tree/master/0935-knight-dialer) |
 | [0940-distinct-subsequences-ii](https://github.com/Shezan-Anwar/DSA/tree/master/0940-distinct-subsequences-ii) |
 | [1025-divisor-game](https://github.com/Shezan-Anwar/DSA/tree/master/1025-divisor-game) |
 | [1137-n-th-tribonacci-number](https://github.com/Shezan-Anwar/DSA/tree/master/1137-n-th-tribonacci-number) |
