@@ -247,6 +247,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Shezan-Anwar/DSA/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0032-longest-valid-parentheses](https://github.com/Shezan-Anwar/DSA/tree/master/0032-longest-valid-parentheses) |
 | [0044-wildcard-matching](https://github.com/Shezan-Anwar/DSA/tree/master/0044-wildcard-matching) |
+| [0058-length-of-last-word](https://github.com/Shezan-Anwar/DSA/tree/master/0058-length-of-last-word) |
 | [0067-add-binary](https://github.com/Shezan-Anwar/DSA/tree/master/0067-add-binary) |
 | [0076-minimum-window-substring](https://github.com/Shezan-Anwar/DSA/tree/master/0076-minimum-window-substring) |
 | [0091-decode-ways](https://github.com/Shezan-Anwar/DSA/tree/master/0091-decode-ways) |
