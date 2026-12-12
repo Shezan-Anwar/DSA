@@ -71,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1563-stone-game-v](https://github.com/Shezan-Anwar/DSA/tree/master/1563-stone-game-v) |
 | [1584-min-cost-to-connect-all-points](https://github.com/Shezan-Anwar/DSA/tree/master/1584-min-cost-to-connect-all-points) |
 | [1686-stone-game-vi](https://github.com/Shezan-Anwar/DSA/tree/master/1686-stone-game-vi) |
+| [1690-stone-game-vii](https://github.com/Shezan-Anwar/DSA/tree/master/1690-stone-game-vii) |
 | [1872-stone-game-viii](https://github.com/Shezan-Anwar/DSA/tree/master/1872-stone-game-viii) |
 | [1882-process-tasks-using-servers](https://github.com/Shezan-Anwar/DSA/tree/master/1882-process-tasks-using-servers) |
 | [1920-build-array-from-permutation](https://github.com/Shezan-Anwar/DSA/tree/master/1920-build-array-from-permutation) |
@@ -180,6 +181,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1510-stone-game-iv](https://github.com/Shezan-Anwar/DSA/tree/master/1510-stone-game-iv) |
 | [1563-stone-game-v](https://github.com/Shezan-Anwar/DSA/tree/master/1563-stone-game-v) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/Shezan-Anwar/DSA/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
+| [1690-stone-game-vii](https://github.com/Shezan-Anwar/DSA/tree/master/1690-stone-game-vii) |
 | [1872-stone-game-viii](https://github.com/Shezan-Anwar/DSA/tree/master/1872-stone-game-viii) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/Shezan-Anwar/DSA/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Shezan-Anwar/DSA/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
@@ -400,6 +402,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1563-stone-game-v](https://github.com/Shezan-Anwar/DSA/tree/master/1563-stone-game-v) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/Shezan-Anwar/DSA/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [1686-stone-game-vi](https://github.com/Shezan-Anwar/DSA/tree/master/1686-stone-game-vi) |
+| [1690-stone-game-vii](https://github.com/Shezan-Anwar/DSA/tree/master/1690-stone-game-vii) |
 | [1872-stone-game-viii](https://github.com/Shezan-Anwar/DSA/tree/master/1872-stone-game-viii) |
 | [1927-sum-game](https://github.com/Shezan-Anwar/DSA/tree/master/1927-sum-game) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Shezan-Anwar/DSA/tree/master/1979-find-greatest-common-divisor-of-array) |
@@ -639,6 +642,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1510-stone-game-iv](https://github.com/Shezan-Anwar/DSA/tree/master/1510-stone-game-iv) |
 | [1563-stone-game-v](https://github.com/Shezan-Anwar/DSA/tree/master/1563-stone-game-v) |
 | [1686-stone-game-vi](https://github.com/Shezan-Anwar/DSA/tree/master/1686-stone-game-vi) |
+| [1690-stone-game-vii](https://github.com/Shezan-Anwar/DSA/tree/master/1690-stone-game-vii) |
 | [1872-stone-game-viii](https://github.com/Shezan-Anwar/DSA/tree/master/1872-stone-game-viii) |
 | [1927-sum-game](https://github.com/Shezan-Anwar/DSA/tree/master/1927-sum-game) |
 | [2029-stone-game-ix](https://github.com/Shezan-Anwar/DSA/tree/master/2029-stone-game-ix) |
@@ -650,6 +654,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1406-stone-game-iii](https://github.com/Shezan-Anwar/DSA/tree/master/1406-stone-game-iii) |
 | [1510-stone-game-iv](https://github.com/Shezan-Anwar/DSA/tree/master/1510-stone-game-iv) |
 | [1686-stone-game-vi](https://github.com/Shezan-Anwar/DSA/tree/master/1686-stone-game-vi) |
+| [1690-stone-game-vii](https://github.com/Shezan-Anwar/DSA/tree/master/1690-stone-game-vii) |
 | [1872-stone-game-viii](https://github.com/Shezan-Anwar/DSA/tree/master/1872-stone-game-viii) |
 | [2029-stone-game-ix](https://github.com/Shezan-Anwar/DSA/tree/master/2029-stone-game-ix) |
 ## Zero-Sum Game
@@ -660,6 +665,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1406-stone-game-iii](https://github.com/Shezan-Anwar/DSA/tree/master/1406-stone-game-iii) |
 | [1510-stone-game-iv](https://github.com/Shezan-Anwar/DSA/tree/master/1510-stone-game-iv) |
 | [1686-stone-game-vi](https://github.com/Shezan-Anwar/DSA/tree/master/1686-stone-game-vi) |
+| [1690-stone-game-vii](https://github.com/Shezan-Anwar/DSA/tree/master/1690-stone-game-vii) |
 | [1872-stone-game-viii](https://github.com/Shezan-Anwar/DSA/tree/master/1872-stone-game-viii) |
 | [2029-stone-game-ix](https://github.com/Shezan-Anwar/DSA/tree/master/2029-stone-game-ix) |
 ## Divide and Conquer
