@@ -1,42 +1,43 @@
 class Solution {
-public:
-    int memo[501][501];
-    vector<int> prefix;
-
-    int getSum(int l, int r) {
+    int getSum(int l, int r, const vector<int>& prefix) {
         return prefix[r + 1] - prefix[l];
     }
 
-    int solve(int i, int j) {
+    int solve(int i, int j, vector<vector<int>>& dp, const vector<int>& prefix) {
         if (i >= j) return 0;
-        if (memo[i][j] != -1) return memo[i][j];
+        if (dp[i][j] != -1) return dp[i][j];
 
         int maxScore = 0;
 
         for (int k = i; k < j; ++k) {
-            int leftSum = getSum(i, k);
-            int rightSum = getSum(k + 1, j);
+            int leftSum = getSum(i, k, prefix);
+            int rightSum = getSum(k + 1, j, prefix);
 
             if (leftSum < rightSum) {
-                maxScore = max(maxScore, leftSum + solve(i, k));
+                maxScore = max(maxScore, leftSum + solve(i, k, dp, prefix));
             } else if (rightSum < leftSum) {
-                maxScore = max(maxScore, rightSum + solve(k + 1, j));
+                maxScore = max(maxScore, rightSum + solve(k + 1, j, dp, prefix));
             } else {
-                maxScore = max(maxScore, leftSum + max(solve(i, k), solve(k + 1, j)));
+                maxScore = max(
+                    maxScore,
+                    leftSum + max(solve(i, k, dp, prefix), solve(k + 1, j, dp, prefix))
+                );
             }
         }
 
-        return memo[i][j] = maxScore;
+        return dp[i][j] = maxScore;
     }
+
+public:
     int stoneGameV(vector<int>& stoneValue) {
         int n = stoneValue.size();
-        memset(memo, -1, sizeof(memo));
-        
-        prefix.assign(n + 1, 0);
+        vector<vector<int>> dp(n, vector<int>(n, -1));
+        vector<int> prefix(n + 1, 0);
+
         for (int i = 0; i < n; ++i) {
             prefix[i + 1] = prefix[i] + stoneValue[i];
         }
 
-        return solve(0, n - 1);
+        return solve(0, n - 1, dp, prefix);
     }
 };
