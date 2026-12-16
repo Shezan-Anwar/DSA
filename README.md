@@ -57,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0877-stone-game](https://github.com/Shezan-Anwar/DSA/tree/master/0877-stone-game) |
 | [0931-minimum-falling-path-sum](https://github.com/Shezan-Anwar/DSA/tree/master/0931-minimum-falling-path-sum) |
 | [0983-minimum-cost-for-tickets](https://github.com/Shezan-Anwar/DSA/tree/master/0983-minimum-cost-for-tickets) |
+| [1105-filling-bookcase-shelves](https://github.com/Shezan-Anwar/DSA/tree/master/1105-filling-bookcase-shelves) |
 | [1140-stone-game-ii](https://github.com/Shezan-Anwar/DSA/tree/master/1140-stone-game-ii) |
 | [1260-shift-2d-grid](https://github.com/Shezan-Anwar/DSA/tree/master/1260-shift-2d-grid) |
 | [1262-greatest-sum-divisible-by-three](https://github.com/Shezan-Anwar/DSA/tree/master/1262-greatest-sum-divisible-by-three) |
@@ -173,6 +174,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0940-distinct-subsequences-ii](https://github.com/Shezan-Anwar/DSA/tree/master/0940-distinct-subsequences-ii) |
 | [0983-minimum-cost-for-tickets](https://github.com/Shezan-Anwar/DSA/tree/master/0983-minimum-cost-for-tickets) |
 | [1025-divisor-game](https://github.com/Shezan-Anwar/DSA/tree/master/1025-divisor-game) |
+| [1105-filling-bookcase-shelves](https://github.com/Shezan-Anwar/DSA/tree/master/1105-filling-bookcase-shelves) |
 | [1137-n-th-tribonacci-number](https://github.com/Shezan-Anwar/DSA/tree/master/1137-n-th-tribonacci-number) |
 | [1140-stone-game-ii](https://github.com/Shezan-Anwar/DSA/tree/master/1140-stone-game-ii) |
 | [1262-greatest-sum-divisible-by-three](https://github.com/Shezan-Anwar/DSA/tree/master/1262-greatest-sum-divisible-by-three) |
