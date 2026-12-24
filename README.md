@@ -403,6 +403,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0096-unique-binary-search-trees](https://github.com/Shezan-Anwar/DSA/tree/master/0096-unique-binary-search-trees) |
 | [0258-add-digits](https://github.com/Shezan-Anwar/DSA/tree/master/0258-add-digits) |
 | [0279-perfect-squares](https://github.com/Shezan-Anwar/DSA/tree/master/0279-perfect-squares) |
+| [0319-bulb-switcher](https://github.com/Shezan-Anwar/DSA/tree/master/0319-bulb-switcher) |
 | [0486-predict-the-winner](https://github.com/Shezan-Anwar/DSA/tree/master/0486-predict-the-winner) |
 | [0509-fibonacci-number](https://github.com/Shezan-Anwar/DSA/tree/master/0509-fibonacci-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Shezan-Anwar/DSA/tree/master/0628-maximum-product-of-three-numbers) |
@@ -878,6 +879,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Brainteaser
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/Shezan-Anwar/DSA/tree/master/0319-bulb-switcher) |
 | [1025-divisor-game](https://github.com/Shezan-Anwar/DSA/tree/master/1025-divisor-game) |
 ## Impartial Game
 |  |
