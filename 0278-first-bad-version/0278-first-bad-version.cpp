@@ -4,7 +4,7 @@
 class Solution {
 public:
     int firstBadVersion(int n) {
-        int st = 0,ans = -1;
+        int st = 1,ans = -1;
         int end = n;
         while(st<=end){
             int mid = st + (end - st) / 2;
@@ -13,7 +13,7 @@ public:
                 ans = mid;
 
             }
-            else if(!isBadVersion(mid)){
+            else{
                 st = mid+1;
             }
         }
